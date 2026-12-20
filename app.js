@@ -23,9 +23,10 @@
     "hero.kicker": "Client mod · Minecraft Java",
     "hero.h1": "The ESC menu, rebuilt.",
     "hero.lead": "APEX MENU replaces the vanilla pause screen with a glass panel drawn over the world itself: seven settings tabs, a live preview rail, and an in-game mod browser that only pulls builds matching your loader and Minecraft version.",
-    "cta.download": "Download",
+    "cta.download": "Download ApexLauncher — mod included",
     "cta.source": "Open source",
-    "hero.meta": "Version 1.1.0 · shows in-game as APEX CLIENT · Fabric · Forge · NeoForge",
+    "hero.jar": "or take just the mod jar",
+    "hero.meta": "Version 1.1.0 · Fabric · Forge · NeoForge · client-side",
     "hero.caption": "The pause screen over a real world. The panel is glass, and the world shows through it.",
     "feat.kicker": "Features",
     "feat.h2": "Everything on one screen",
@@ -44,18 +45,19 @@
     "f6.p": "All of it runs on your side: it changes the screens you see and does not need to be installed on the server.",
     "shots.kicker": "Screens",
     "shots.h2": "Captured in-game",
-    "shots.sub": "Not renders, not a mockup: stills from a build running on Minecraft 1.20.1.",
+    "shots.sub": "Not renders, not a mockup: stills from a build running on Minecraft 1.20.1. The screen is labelled APEX CLIENT in-game.",
     "g1.c": "MODS tab: library, keystrokes and the FPS counter in the left rail.",
     "g2.c": "HUD OVERLAYS tab: HUD background, coordinates, FPS counter and layout.",
     "g3.c": "The same screen on a flat world: no dim, sky and grass behind it.",
     "g4.c": "The same screen on the game's main menu.",
     "tabs.label": "The seven tabs",
     "dl.kicker": "Download",
-    "dl.h2": "Get APEX MENU",
-    "dl.p": "No GitHub release is published yet. What exists today is what the repository's CI pipeline produces: a Forge 1.20.1 build and a NeoForge 1.21.1 build. Pick the row that matches your setup — a jar built for another loader will not load.",
-    "dl.btn": "Pick your build",
-    "dl.fine": "Downloading artifacts from GitHub needs a GitHub sign-in.",
-    "compat.caption": "Compatibility",
+    "dl.h2": "Download ApexLauncher, mod included",
+    "dl.p": "ApexLauncher is the Minecraft launcher for Windows, and APEX MENU ships inside it: install it and play. If you only want the mod in a setup you already have, take the jar.",
+    "dl.btn": "Download ApexLauncher",
+    "dl.jar": "or take just the mod jar",
+    "dl.fine": "Jar builds come out of the CI pipeline on GitHub, and downloading them needs a GitHub sign-in.",
+    "compat.caption": "Jar compatibility",
     "compat.loader": "Loader",
     "compat.mc": "Minecraft",
     "compat.state": "Status",
@@ -64,10 +66,10 @@
     "inst.kicker": "Install",
     "inst.h2": "Three steps",
     "inst.sub": "No installer, no side steps: one file in the mods folder.",
-    "s1.t": "Install the right loader",
-    "s1.p": "Fabric, Forge or NeoForge, on the same Minecraft version you are going to play.",
-    "s2.t": "Drop the jar in mods",
-    "s2.p": "On Windows:",
+    "s1.t": "With ApexLauncher",
+    "s1.p": "Download the launcher above. The mod is already inside it, so you need no other file.",
+    "s2.t": "Or with the jar",
+    "s2.p": "Install the loader that matches your version, then drop the jar in the mods folder. On Windows:",
     "s2b.p": "On Linux and macOS:",
     "s3.t": "Start the game, press ESC",
     "s3.p": "APEX MENU opens instead of the vanilla pause screen, and the settings live inside it.",
@@ -79,7 +81,7 @@
     "src.btn": "Open the repository",
     "foot.note": "Every image on this page is a screenshot of the game itself.",
     "dlg.title": "Pick your loader and version",
-    "dlg.sub": "These are the builds that exist today. No release is published yet, so downloads come from the CI pipeline's output on GitHub.",
+    "dlg.sub": "These are the jar builds available today. If you installed ApexLauncher you do not need anything here.",
     "dlg.foot": "GitHub build artifacts need a GitHub sign-in to download. Once the first release is published, the download button will point straight at a jar.",
     "dlg.open": "Open build",
     "dlg.soon": "Not published"
@@ -181,7 +183,7 @@
     }
 
     var dlg = document.getElementById("dlDialog");
-    ["downloadBtn", "downloadBtn2"].forEach(function (id) {
+    ["jarBtn", "jarBtn2"].forEach(function (id) {
       var b = document.getElementById(id);
       if (!b || !dlg) return;
       b.addEventListener("click", function () {

@@ -54,16 +54,17 @@
       <h1 data-i18n="hero.h1">قائمة الـ ESC، مُعاد بناؤها من الصفر.</h1>
       <p class="lead" data-i18n="hero.lead">يستبدل APEX MENU شاشة الوقفة الأصلية بلوحة زجاجية فوق العالم مباشرة: سبعة تابات إعدادات، وشريط معاينة حيّة، ومتصفّح مودات داخل اللعبة يجلب من Modrinth النسخ المطابقة للودر وإصدار ماين كرافت الذي تشغّله فقط.</p>
       <div class="cta-row">
-        <button class="btn btn-primary" id="downloadBtn" type="button">
+        <a class="btn btn-primary" href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases/latest" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19.5h16"/></svg>
-          <span data-i18n="cta.download">تحميل</span>
-        </button>
+          <span data-i18n="cta.download">نزّل ApexLauncher — المود جواه</span>
+        </a>
         <a class="btn btn-ghost" href="https://github.com/ahmohu123-ctrl/apexmenu-ci" target="_blank" rel="noopener">
           <svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
           <span data-i18n="cta.source">المصدر المفتوح</span>
         </a>
       </div>
-      <p class="meta" data-i18n="hero.meta">الإصدار 1.1.0 · يظهر داخل اللعبة باسم APEX CLIENT · Fabric · Forge · NeoForge</p>
+      <p class="alt-line"><button class="link-btn" id="jarBtn" type="button" data-i18n="hero.jar">أو خد ملف المود لوحده (jar)</button></p>
+      <p class="meta" data-i18n="hero.meta">الإصدار 1.1.0 · Fabric · Forge · NeoForge · يعمل من جهة اللاعب</p>
     </div>
 
     <figure class="shot hero-shot reveal">
@@ -118,7 +119,7 @@
     <div class="section-head reveal">
       <p class="kicker" data-i18n="shots.kicker">الشاشات</p>
       <h2 data-i18n="shots.h2">لقطات من اللعبة</h2>
-      <p class="section-sub" data-i18n="shots.sub">ليست رندرات ولا موك أب: لقطات من نسخة تعمل على ماين كرافت 1.20.1.</p>
+      <p class="section-sub" data-i18n="shots.sub">ليست رندرات ولا موك أب: لقطات من نسخة تعمل على ماين كرافت 1.20.1. الشاشة داخل اللعبة مكتوب عليها APEX CLIENT.</p>
     </div>
     <div class="gallery">
       <figure class="shot reveal">
@@ -159,17 +160,18 @@
     <div class="download-card reveal">
       <div class="download-copy">
         <p class="kicker" data-i18n="dl.kicker">التحميل</p>
-        <h2 data-i18n="dl.h2">نزّل APEX MENU</h2>
-        <p data-i18n="dl.p">لا يوجد إصدار منشور على GitHub بعد. المتاح فعلاً اليوم هو ما ينتجه خط البناء في المستودع: نسخة Forge 1.20.1 ونسخة NeoForge 1.21.1. اختر الصف المطابق لإعدادك، فالجار المبني للودر آخر لا يعمل.</p>
-        <button class="btn btn-primary btn-lg" id="downloadBtn2" type="button">
+        <h2 data-i18n="dl.h2">نزّل ApexLauncher، المود جواه</h2>
+        <p data-i18n="dl.p">ApexLauncher لانشر ماين كرافت للويندوز، وAPEX MENU متضمّن داخله: تنزّله وتشغّل اللعبة على طول. ولو عايز المود لوحده في نسخة عندك، خد ملف الـ jar.</p>
+        <a class="btn btn-primary btn-lg" href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases/latest" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19.5h16"/></svg>
-          <span data-i18n="dl.btn">اختر النسخة</span>
-        </button>
-        <p class="fine" data-i18n="dl.fine">تنزيل الـ artifacts من GitHub يحتاج تسجيل دخول بحساب GitHub.</p>
+          <span data-i18n="dl.btn">نزّل ApexLauncher</span>
+        </a>
+        <p class="alt-line"><button class="link-btn" id="jarBtn2" type="button" data-i18n="dl.jar">أو خد ملف المود لوحده (jar)</button></p>
+        <p class="fine" data-i18n="dl.fine">نسخ الـ jar بتطلع من خط البناء على GitHub، وتنزيلها يحتاج تسجيل دخول بحساب GitHub.</p>
       </div>
       <div class="compat">
-        <table>
-          <caption data-i18n="compat.caption">التوافق</caption>
+        <p class="compat-title" data-i18n="compat.caption">توافق ملف المود (jar)</p>
+        <table aria-label="توافق ملف المود">
           <thead>
             <tr><th data-i18n="compat.loader">اللودر</th><th data-i18n="compat.mc">ماين كرافت</th><th data-i18n="compat.state">الحالة</th></tr>
           </thead>
@@ -195,13 +197,13 @@
     <ol class="steps">
       <li class="reveal">
         <span class="step-n mono">01</span>
-        <h3 data-i18n="s1.t">ثبّت اللودر المناسب</h3>
-        <p data-i18n="s1.p">Fabric أو Forge أو NeoForge، بنفس إصدار ماين كرافت الذي ستلعب به.</p>
+        <h3 data-i18n="s1.t">بـ ApexLauncher</h3>
+        <p data-i18n="s1.p">نزّل اللانشر من الرابط بالأعلى. المود موجود داخله بالفعل، فلا تحتاج أي ملف آخر.</p>
       </li>
       <li class="reveal">
         <span class="step-n mono">02</span>
-        <h3 data-i18n="s2.t">ضع ملف الـ jar في مجلد mods</h3>
-        <p data-i18n="s2.p">على ويندوز:</p>
+        <h3 data-i18n="s2.t">أو بالـ jar</h3>
+        <p data-i18n="s2.p">ثبّت اللودر المطابق لإصدارك، ثم ضع ملف الـ jar في مجلد mods. على ويندوز:</p>
         <code dir="ltr">%appdata%\.minecraft\mods</code>
         <p data-i18n="s2b.p">وعلى لينكس وماك:</p>
         <code dir="ltr">~/.minecraft/mods</code>
@@ -257,7 +259,7 @@
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
     </button>
   </form>
-  <p class="dlg-sub" data-i18n="dlg.sub">هذه هي النسخ المتاحة اليوم. لا يوجد release منشور بعد، فالتنزيل يتم من مخرجات خط البناء في GitHub.</p>
+  <p class="dlg-sub" data-i18n="dlg.sub">دي نسخ الـ jar المتاحة النهاردة. لو نزّلت ApexLauncher فمش محتاج حاجة من هنا.</p>
   <ul class="dlg-list" id="dlList"></ul>
   <p class="dlg-foot" data-i18n="dlg.foot">مخرجات البناء على GitHub تتطلب تسجيل دخول بحساب GitHub لتنزيلها. عند نشر أول release سيصبح زرار التحميل رابطاً مباشراً لملف الـ jar.</p>
 </dialog>
