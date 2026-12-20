@@ -11,7 +11,7 @@
     { loader: "NeoForge", mc: "1.21.1", file: "apexmenu-1.21.1-neoforge.jar" },
     { loader: "Fabric", mc: "1.20.1", file: "apexmenu-1.20.1-fabric.jar" },
     { loader: "Fabric", mc: "1.21.1", file: "apexmenu-1.21.1-fabric.jar" },
-    { loader: "Fabric", mc: "1.21.11", file: "" },
+    { loader: "Fabric", mc: "1.21.11", file: "apexmenu-1.21.11-fabric.jar" },
     { loader: "Fabric", mc: "26.4.1", file: "" }
   ];
 
