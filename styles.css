@@ -227,7 +227,8 @@ figcaption{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
   display:inline-block;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;
   white-space:nowrap
 }
-.pill-ok{color:#0a2415;background:linear-gradient(180deg,#6bf0a0,#37cd6b)}
+.pill-ok{color:#0a2415;background:linear-gradient(180deg,#6bf0a0,#37cd6b);text-decoration:none}
+a.pill-ok:hover{filter:brightness(1.08)}
 .pill-soon{color:#a9bbaf;background:rgba(255,255,255,.06);border:1px solid var(--line-2)}
 
 /* ---------- install ---------- */

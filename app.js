@@ -5,13 +5,14 @@
   var RUN = "https://github.com/ahmohu123-ctrl/apexmenu-ci/actions/runs/50624119847";
   var REPO = "https://github.com/ahmohu123-ctrl/apexmenu-ci";
 
+  var REL = "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.1.0/";
   var BUILDS = [
-    { loader: "Forge", mc: "1.20.1", state: "ci", href: RUN },
-    { loader: "NeoForge", mc: "1.21.1", state: "ci", href: RUN },
-    { loader: "Fabric", mc: "1.20.1", state: "soon" },
-    { loader: "Fabric", mc: "1.21.1", state: "soon" },
-    { loader: "Fabric", mc: "1.21.11", state: "soon" },
-    { loader: "Fabric", mc: "26.4.1", state: "soon" }
+    { loader: "Forge", mc: "1.20.1", file: "apexmenu-1.20.1-forge.jar" },
+    { loader: "NeoForge", mc: "1.21.1", file: "apexmenu-1.21.1-neoforge.jar" },
+    { loader: "Fabric", mc: "1.20.1", file: "apexmenu-1.20.1-fabric.jar" },
+    { loader: "Fabric", mc: "1.21.1", file: "apexmenu-1.21.1-fabric.jar" },
+    { loader: "Fabric", mc: "1.21.11", file: "" },
+    { loader: "Fabric", mc: "26.4.1", file: "" }
   ];
 
   var EN = {
@@ -57,13 +58,13 @@
     "dl.p": "ApexLauncher is the Minecraft launcher for Windows, and the mod is coming inside it. If you need APEX MENU now, take the jar below.",
     "dl.btn": "Download ApexLauncher",
     "dl.jar": "or take just the mod jar",
-    "dl.fine": "Jar builds come out of the CI pipeline on GitHub, and downloading them needs a GitHub sign-in.",
-    "compat.caption": "Jar compatibility",
+        "compat.caption": "Jar compatibility",
     "compat.loader": "Loader",
     "compat.mc": "Minecraft",
     "compat.state": "Status",
     "state.ci": "CI build",
-    "state.soon": "Not published yet",
+    "state.dl": "Download",
+    "state.soon": "Not in this release yet",
     "inst.kicker": "Install",
     "inst.h2": "Three steps",
     "inst.sub": "No installer, no side steps: one file in the mods folder.",
@@ -82,8 +83,8 @@
     "src.btn": "Open the repository",
     "foot.note": "Every image on this page is a screenshot of the game itself.",
     "dlg.title": "Pick your loader and version",
-    "dlg.sub": "These are the jar builds available today, and right now they are the only way to get the mod.",
-    "dlg.foot": "GitHub build artifacts need a GitHub sign-in to download. Once the first release is published, the download button will point straight at a jar.",
+    "dlg.sub": "These are the jars in release v1.1.0.",
+    "dlg.foot": "Files come from release v1.1.0 on GitHub. A jar built for another loader will not load, so check the loader and version first.",
     "dlg.open": "Open build",
     "dlg.soon": "Not published"
   };
@@ -136,29 +137,26 @@
       var box = document.createElement("div");
       var name = document.createElement("div");
       name.className = "dl-name";
-      name.textContent = b.loader + " · " + b.mc;
+      name.textContent = b.loader + " \u00b7 " + b.mc;
       var sub = document.createElement("div");
       sub.className = "dl-sub";
-      sub.textContent = b.state === "ci"
-        ? (lang === "ar" ? "جاهز من خط البناء" : "built by CI")
-        : (lang === "ar" ? "غير منشور بعد" : "not published yet");
+      sub.textContent = b.file || (lang === "ar" ? "\u0645\u0634 \u0641\u064a \u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u062f\u0647" : "not in this release yet");
       box.appendChild(name);
       box.appendChild(sub);
       li.appendChild(box);
 
       var cta = document.createElement("div");
       cta.className = "dl-cta";
-      if (b.state === "ci" && b.href) {
+      if (b.file) {
         var a = document.createElement("a");
-        a.href = b.href;
-        a.target = "_blank";
-        a.rel = "noopener";
-        a.textContent = lang === "ar" ? "افتح البناء" : "Open build";
+        a.href = REL + b.file;
+        a.setAttribute("download", "");
+        a.textContent = lang === "ar" ? "\u062a\u062d\u0645\u064a\u0644" : "Download";
         cta.appendChild(a);
       } else {
-        var s = document.createElement("span");
-        s.textContent = lang === "ar" ? "غير منشور" : "not published";
-        cta.appendChild(s);
+        var s2 = document.createElement("span");
+        s2.textContent = lang === "ar" ? "\u0645\u0634 \u0645\u062a\u0627\u062d" : "not available";
+        cta.appendChild(s2);
       }
       li.appendChild(cta);
       list.appendChild(li);
