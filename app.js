@@ -1,0 +1,241 @@
+/* APEX MENU — landing page behaviour */
+(function () {
+  "use strict";
+
+  var RUN = "https://github.com/ahmohu123-ctrl/apexmenu-ci/actions/runs/50624119847";
+  var REPO = "https://github.com/ahmohu123-ctrl/apexmenu-ci";
+
+  var BUILDS = [
+    { loader: "Forge", mc: "1.20.1", state: "ci", href: RUN },
+    { loader: "NeoForge", mc: "1.21.1", state: "ci", href: RUN },
+    { loader: "Fabric", mc: "1.20.1", state: "soon" },
+    { loader: "Fabric", mc: "1.21.1", state: "soon" },
+    { loader: "Fabric", mc: "1.21.11", state: "soon" },
+    { loader: "Fabric", mc: "26.4.1", state: "soon" }
+  ];
+
+  var EN = {
+    "nav.features": "Features",
+    "nav.shots": "Screens",
+    "nav.download": "Download",
+    "nav.install": "Install",
+    "nav.source": "Source",
+    "hero.kicker": "Client mod · Minecraft Java",
+    "hero.h1": "The ESC menu, rebuilt.",
+    "hero.lead": "APEX MENU replaces the vanilla pause screen with a glass panel drawn over the world itself: seven settings tabs, a live preview rail, and an in-game mod browser that only pulls builds matching your loader and Minecraft version.",
+    "cta.download": "Download",
+    "cta.source": "Open source",
+    "hero.meta": "Version 1.1.0 · Fabric · Forge · NeoForge · client-side",
+    "hero.caption": "The pause screen over a real world. The panel is glass, and the world shows through it.",
+    "feat.kicker": "Features",
+    "feat.h2": "Everything on one screen",
+    "feat.sub": "The screen you open every minute in the game is now the good-looking part of it.",
+    "f1.t": "Glass over the world",
+    "f1.p": "No black dim, no shadow plate. The panel is drawn at 50% and 35% alpha over whatever you are standing in, so the world stays readable behind it.",
+    "f2.t": "Seven tabs",
+    "f2.p": "MODS, HUD OVERLAYS, PERFORMANCE, KEYSTROKES, COSMETICS, KEYBINDS, PROFILES. The tabs slide; the screen is never reloaded.",
+    "f3.t": "Download mods in-game",
+    "f3.p": "The MODS tab searches Modrinth and lists only builds for the loader and Minecraft version you are actually running. No build for your version means it is not in the list at all.",
+    "f4.t": "Live preview rail",
+    "f4.p": "Library, keystrokes, FPS counter, minimap and radar, armor status, crosshair. Every card shows what it looks like before you turn it on.",
+    "f5.t": "Motion and sound",
+    "f5.p": "Open and close animation, hover and press states on every button, tab transitions, and UI sounds.",
+    "f6.t": "A UI mod",
+    "f6.p": "All of it runs on your side: it changes the screens you see and does not need to be installed on the server.",
+    "shots.kicker": "Screens",
+    "shots.h2": "Captured in-game",
+    "shots.sub": "Not renders, not a mockup: stills from a build running on Minecraft 1.20.1.",
+    "g1.c": "MODS tab: library, keystrokes and the FPS counter in the left rail.",
+    "g2.c": "HUD OVERLAYS tab: HUD background, coordinates, FPS counter and layout.",
+    "g3.c": "The same screen on a flat world: no dim, sky and grass behind it.",
+    "g4.c": "The same screen on the game's main menu.",
+    "tabs.label": "The seven tabs",
+    "dl.kicker": "Download",
+    "dl.h2": "Get APEX MENU",
+    "dl.p": "No GitHub release is published yet. What exists today is what the repository's CI pipeline produces: a Forge 1.20.1 build and a NeoForge 1.21.1 build. Pick the row that matches your setup — a jar built for another loader will not load.",
+    "dl.btn": "Pick your build",
+    "dl.fine": "Downloading artifacts from GitHub needs a GitHub sign-in.",
+    "compat.caption": "Compatibility",
+    "compat.loader": "Loader",
+    "compat.mc": "Minecraft",
+    "compat.state": "Status",
+    "state.ci": "CI build",
+    "state.soon": "Not published yet",
+    "inst.kicker": "Install",
+    "inst.h2": "Three steps",
+    "inst.sub": "No installer, no side steps: one file in the mods folder.",
+    "s1.t": "Install the right loader",
+    "s1.p": "Fabric, Forge or NeoForge, on the same Minecraft version you are going to play.",
+    "s2.t": "Drop the jar in mods",
+    "s2.p": "On Windows:",
+    "s2b.p": "On Linux and macOS:",
+    "s3.t": "Start the game, press ESC",
+    "s3.p": "APEX MENU opens instead of the vanilla pause screen, and the settings live inside it.",
+    "warn.t": "A jar built for another loader will not load.",
+    "warn.p": "Install the Forge build on Fabric (or the other way round) and the mod will not load: it shows as incompatible in the mod list or the game stops at startup. Check the loader and version row before you download.",
+    "src.kicker": "Source",
+    "src.h2": "Open on GitHub",
+    "src.p": "The code and the build pipeline live in one public repository. You can read what gets built, build it yourself, and follow what changes.",
+    "src.btn": "Open the repository",
+    "foot.note": "Every image on this page is a screenshot of the game itself.",
+    "dlg.title": "Pick your loader and version",
+    "dlg.sub": "These are the builds that exist today. No release is published yet, so downloads come from the CI pipeline's output on GitHub.",
+    "dlg.foot": "GitHub build artifacts need a GitHub sign-in to download. Once the first release is published, the download button will point straight at a jar.",
+    "dlg.open": "Open build",
+    "dlg.soon": "Not published"
+  };
+
+  var TITLE = {
+    ar: "APEX MENU — قائمة ESC جديدة لماين كرافت جافا",
+    en: "APEX MENU — a new ESC menu for Minecraft Java"
+  };
+  var DESC = {
+    ar: "APEX MENU يستبدل شاشة الوقفة في ماين كرافت جافا بلوحة زجاجية فوق العالم: سبعة تابات إعدادات، معاينة حيّة، ومتصفّح مودات داخل اللعبة يجلب من Modrinth النسخ المطابقة لإصدارك. مفتوح المصدر.",
+    en: "APEX MENU replaces Minecraft Java's pause screen with a glass panel over the world: seven settings tabs, a live preview rail, and an in-game Modrinth browser that only offers builds for your version."
+  };
+
+  var lang = "ar";
+  var snap = new Map();
+
+  function snapshot() {
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      snap.set(el.getAttribute("data-i18n"), el.textContent);
+    });
+  }
+
+  function render(l) {
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      var v = l === "en" ? EN[k] : snap.get(k);
+      if (typeof v === "string") el.textContent = v;
+    });
+    var html = document.documentElement;
+    html.lang = l;
+    html.dir = l === "ar" ? "rtl" : "ltr";
+    document.title = TITLE[l];
+    var d = document.querySelector('meta[name="description"]');
+    if (d) d.setAttribute("content", DESC[l]);
+    var btn = document.getElementById("langBtn");
+    if (btn) {
+      btn.textContent = l === "ar" ? "EN" : "AR";
+      btn.setAttribute("aria-label", l === "ar" ? "Switch to English" : "التبديل إلى العربية");
+    }
+    renderBuilds();
+  }
+
+  function renderBuilds() {
+    var list = document.getElementById("dlList");
+    if (!list) return;
+    list.innerHTML = "";
+    BUILDS.forEach(function (b) {
+      var li = document.createElement("li");
+
+      var box = document.createElement("div");
+      var name = document.createElement("div");
+      name.className = "dl-name";
+      name.textContent = b.loader + " · " + b.mc;
+      var sub = document.createElement("div");
+      sub.className = "dl-sub";
+      sub.textContent = b.state === "ci"
+        ? (lang === "ar" ? "جاهز من خط البناء" : "built by CI")
+        : (lang === "ar" ? "غير منشور بعد" : "not published yet");
+      box.appendChild(name);
+      box.appendChild(sub);
+      li.appendChild(box);
+
+      var cta = document.createElement("div");
+      cta.className = "dl-cta";
+      if (b.state === "ci" && b.href) {
+        var a = document.createElement("a");
+        a.href = b.href;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = lang === "ar" ? "افتح البناء" : "Open build";
+        cta.appendChild(a);
+      } else {
+        var s = document.createElement("span");
+        s.textContent = lang === "ar" ? "غير منشور" : "not published";
+        cta.appendChild(s);
+      }
+      li.appendChild(cta);
+      list.appendChild(li);
+    });
+  }
+
+  function init() {
+    snapshot();
+    var q = "";
+    try { q = new URLSearchParams(location.search).get("lang") || ""; } catch (e) {}
+    var stored = "";
+    try { stored = localStorage.getItem("apexmenu.lang") || ""; } catch (e) {}
+    lang = q === "en" || q === "ar" ? q : (stored === "en" ? "en" : "ar");
+    render(lang);
+
+    var btn = document.getElementById("langBtn");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        lang = lang === "ar" ? "en" : "ar";
+        try { localStorage.setItem("apexmenu.lang", lang); } catch (e) {}
+        render(lang);
+      });
+    }
+
+    var dlg = document.getElementById("dlDialog");
+    ["downloadBtn", "downloadBtn2"].forEach(function (id) {
+      var b = document.getElementById(id);
+      if (!b || !dlg) return;
+      b.addEventListener("click", function () {
+        if (typeof dlg.showModal === "function") dlg.showModal();
+        else dlg.setAttribute("open", "");
+      });
+    });
+
+    var lb = document.getElementById("lightbox");
+    var lbImg = document.getElementById("lbImg");
+    document.querySelectorAll(".zoomable").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var src = b.getAttribute("data-full");
+        var img = b.querySelector("img");
+        if (!lb || !lbImg || !src) return;
+        lbImg.src = src;
+        lbImg.alt = img ? img.alt : "";
+        lb.hidden = false;
+        document.body.style.overflow = "hidden";
+      });
+    });
+    function closeLb() {
+      if (!lb) return;
+      lb.hidden = true;
+      if (lbImg) lbImg.removeAttribute("src");
+      document.body.style.overflow = "";
+    }
+    if (lb) {
+      lb.addEventListener("click", function (e) {
+        if (e.target === lb || e.target.closest(".lb-close")) closeLb();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && !lb.hidden) closeLb();
+      });
+    }
+
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            en.target.classList.add("in");
+            io.unobserve(en.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+      document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
