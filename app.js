@@ -25,7 +25,7 @@
     "hero.lead": "APEX MENU replaces the vanilla pause screen with a glass panel drawn over the world itself: seven settings tabs, a live preview rail, and an in-game mod browser that only pulls builds matching your loader and Minecraft version.",
     "cta.download": "Download",
     "cta.source": "Open source",
-    "hero.meta": "Version 1.1.0 · Fabric · Forge · NeoForge · client-side",
+    "hero.meta": "Version 1.1.0 · shows in-game as APEX CLIENT · Fabric · Forge · NeoForge",
     "hero.caption": "The pause screen over a real world. The panel is glass, and the world shows through it.",
     "feat.kicker": "Features",
     "feat.h2": "Everything on one screen",
