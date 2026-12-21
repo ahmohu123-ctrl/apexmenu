@@ -65,7 +65,7 @@
     "dl.p": "ApexClient is the Minecraft launcher for Windows, and APEX MENU is inside it: it puts the right jar for your profile's loader and version into mods, so the new screen is there the first time you press ESC. It carries five builds today: Fabric and Forge for 1.20.1, Fabric and NeoForge for 1.21.1, and Fabric for 1.21.11. If you only want the mod, take the jar below.",
     "dl.btn": "Download ApexClient — mod included",
     "dl.jar": "or take just the mod jar",
-    "dl.ver": "ApexClient v1.7.21 · Windows",
+    "dl.ver": "ApexClient v1.7.22 · Windows",
         "compat.caption": "Mod version: 1.7.5 · JAR release tag: v1.7.5",
     "compat.loader": "Loader",
     "compat.mc": "Minecraft",
