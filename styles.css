@@ -229,7 +229,8 @@ figcaption{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
 }
 .pill-ok{color:#0a2415;background:linear-gradient(180deg,#6bf0a0,#37cd6b);text-decoration:none}
 a.pill-ok:hover{filter:brightness(1.08)}
-.pill-soon{color:#a9bbaf;background:rgba(255,255,255,.06);border:1px solid var(--line-2)}
+.pill-unverified{color:#a9bbaf;background:rgba(255,255,255,.06);border:1px solid var(--line-2)}
+.status-cell{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 
 /* ---------- install ---------- */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -274,7 +275,7 @@ a.pill-ok:hover{filter:brightness(1.08)}
 
 /* ---------- dialog ---------- */
 .dlg{
-  width:min(620px,calc(100vw - 28px));border-radius:18px;padding:0;
+  width:min(620px,calc(100vw - 28px));max-height:calc(100vh - 28px);overflow-y:auto;border-radius:18px;padding:0;
   border:1px solid var(--line);color:var(--text);
   background:linear-gradient(180deg,#0d1410,#0a100c);
   box-shadow:0 40px 90px -30px rgba(0,0,0,.95)
@@ -285,7 +286,7 @@ a.pill-ok:hover{filter:brightness(1.08)}
 .dlg-x{background:none;border:1px solid var(--line-2);color:var(--muted);border-radius:9px;width:32px;height:32px;display:grid;place-items:center;cursor:pointer}
 .dlg-x:hover{color:var(--text);border-color:var(--green-2)}
 .dlg-sub{padding:8px 22px 4px;color:var(--muted);font-size:13.6px}
-.dlg-list{list-style:none;margin:12px 0 0;padding:0 12px 6px}
+.dlg-list{list-style:none;margin:12px 0 0;padding:0 12px 6px;max-height:min(54vh,460px);overflow-y:auto;overscroll-behavior:contain}
 .dlg-list li{display:flex;align-items:center;gap:12px;padding:12px;border-radius:11px;border:1px solid transparent}
 .dlg-list li:hover{background:rgba(255,255,255,.04)}
 .dl-name{font-weight:700;font-size:14.5px}

@@ -5,14 +5,22 @@
   var RUN = "https://github.com/ahmohu123-ctrl/apexmenu-ci/actions/runs/50624119847";
   var REPO = "https://github.com/ahmohu123-ctrl/apexmenu-ci";
 
-  var REL = "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.1.0/";
   var BUILDS = [
-    { loader: "Forge", mc: "1.20.1", file: "apexmenu-1.20.1-forge.jar" },
-    { loader: "NeoForge", mc: "1.21.1", file: "apexmenu-1.21.1-neoforge.jar" },
-    { loader: "Fabric", mc: "1.20.1", file: "apexmenu-1.20.1-fabric.jar" },
-    { loader: "Fabric", mc: "1.21.1", file: "apexmenu-1.21.1-fabric.jar" },
-    { loader: "Fabric", mc: "1.21.11", file: "apexmenu-1.21.11-fabric.jar" },
-    { loader: "Fabric", mc: "26.4.1", file: "" }
+    { loader: "Fabric", mc: "1.21.1", file: "apexmenu-1.21.1-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.1-1.7.5.jar", verified: true },
+    { loader: "Forge", mc: "1.21.1", file: "apexmenu-1.21.1-forge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.1-forge-1.7.5.jar", verified: true },
+    { loader: "NeoForge", mc: "1.21.1", file: "apexmenu-1.21.1-neoforge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.1-neoforge-1.7.5.jar", verified: true },
+    { loader: "Fabric", mc: "1.21.11", file: "apexmenu-1.21.11-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.11-1.7.5.jar", verified: true },
+    { loader: "Forge", mc: "1.21.11", file: "apexmenu-1.21.11-forge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.11-forge-1.7.5.jar", verified: true },
+    { loader: "NeoForge", mc: "1.21.11", file: "apexmenu-1.21.11-neoforge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-1.21.11-neoforge-1.7.5.jar", verified: true },
+    { loader: "Fabric", mc: "26.1.2", file: "apexmenu-26.1.2-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.1.2-1.7.5.jar", verified: true },
+    { loader: "Forge", mc: "26.1.2", file: "apexmenu-26.1.2-forge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.1.2-forge-1.7.5.jar", verified: true },
+    { loader: "NeoForge", mc: "26.1.2", file: "apexmenu-26.1.2-neoforge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.1.2-neoforge-1.7.5.jar", verified: true },
+    { loader: "Fabric", mc: "26.3", file: "apexmenu-26.3-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.3-1.7.5.jar", verified: true },
+    { loader: "Forge", mc: "26.3", file: "apexmenu-26.3-forge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.3-forge-1.7.5.jar", verified: true },
+    { loader: "NeoForge", mc: "26.3", file: "apexmenu-26.3-neoforge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.3-neoforge-1.7.5.jar", verified: true },
+    { loader: "Fabric", mc: "26.4.1", file: "apexmenu-26.4.1-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.4.1-1.7.5.jar", verified: true },
+    { loader: "Forge", mc: "26.4.1", file: "apexmenu-26.4.1-forge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.4.1-forge-1.7.5.jar", verified: false },
+    { loader: "NeoForge", mc: "26.4.1", file: "apexmenu-26.4.1-neoforge-1.7.5.jar", url: "https://github.com/ahmohu123-ctrl/apexmenu-ci/releases/download/v1.7.5/apexmenu-26.4.1-neoforge-1.7.5.jar", verified: false }
   ];
 
   var EN = {
@@ -27,7 +35,7 @@
     "cta.download": "Download ApexClient — mod included",
     "cta.source": "Open source",
     "hero.jar": "or take just the mod jar",
-    "hero.meta": "Mod version 1.1.0 · Fabric · Forge · NeoForge · client-side",
+    "hero.meta": "Mod version 1.7.5 · Fabric · Forge · NeoForge · client-side",
     "hero.caption": "The pause screen over a real world. The panel is glass, and the world shows through it.",
     "feat.kicker": "Features",
     "feat.h2": "Everything on one screen",
@@ -58,13 +66,14 @@
     "dl.btn": "Download ApexClient — mod included",
     "dl.jar": "or take just the mod jar",
     "dl.ver": "ApexClient v1.7.14 · Windows",
-        "compat.caption": "Jar compatibility",
+        "compat.caption": "Mod version: 1.7.5 · JAR release tag: v1.7.5",
     "compat.loader": "Loader",
     "compat.mc": "Minecraft",
     "compat.state": "Status",
     "state.ci": "CI build",
     "state.dl": "Download",
-    "state.soon": "Not in this release yet",
+    "state.verified": "Verified",
+    "state.unverified": "Not yet verified",
     "inst.kicker": "Install",
     "inst.h2": "Three steps",
     "inst.sub": "No installer, no side steps: one file in the mods folder.",
@@ -83,10 +92,9 @@
     "src.btn": "Open the repository",
     "foot.note": "Every image on this page is a screenshot of the game itself.",
     "dlg.title": "Pick your loader and version",
-    "dlg.sub": "These are the jars in release v1.1.0.",
-    "dlg.foot": "Files come from release v1.1.0 on GitHub. A jar built for another loader will not load, so check the loader and version first.",
+    "dlg.sub": "Mod version: 1.7.5 · JAR release tag: v1.7.5 · 15 jars.",
+    "dlg.foot": "Thirteen builds are verified by real client boots with the pause screen drawn over a world. The Forge 26.4.1 and NeoForge 26.4.1 jars are published but not yet verified. Check the loader and version before downloading.",
     "dlg.open": "Open build",
-    "dlg.soon": "Not published"
   };
 
   var TITLE = {
@@ -140,7 +148,8 @@
       name.textContent = b.loader + " \u00b7 " + b.mc;
       var sub = document.createElement("div");
       sub.className = "dl-sub";
-      sub.textContent = b.file || (lang === "ar" ? "\u0645\u0634 \u0641\u064a \u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u062f\u0647" : "not in this release yet");
+      var statusText = b.verified ? (lang === "ar" ? "\u062a\u0645 \u0627\u0644\u062a\u062d\u0642\u0642" : EN["state.verified"]) : (lang === "ar" ? "\u0644\u0645 \u064a\u062a\u0645 \u0627\u0644\u062a\u062d\u0642\u0642 \u0628\u0639\u062f" : EN["state.unverified"]);
+      sub.textContent = b.file + " · " + statusText;
       box.appendChild(name);
       box.appendChild(sub);
       li.appendChild(box);
@@ -149,7 +158,7 @@
       cta.className = "dl-cta";
       if (b.file) {
         var a = document.createElement("a");
-        a.href = REL + b.file;
+        a.href = b.url;
         a.setAttribute("download", "");
         a.textContent = lang === "ar" ? "\u062a\u062d\u0645\u064a\u0644" : "Download";
         cta.appendChild(a);
